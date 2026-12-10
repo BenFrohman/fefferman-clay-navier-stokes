@@ -2,6 +2,17 @@
 
 [![certify.yml](https://github.com/BenFrohman/fefferman-clay-navier-stokes/actions/workflows/certify.yml/badge.svg?branch=main)](https://github.com/BenFrohman/fefferman-clay-navier-stokes/actions/workflows/certify.yml)
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47107768105-ff6a4e25/](certificates/kernel-certificate-run47107768105-ff6a4e25/) holds the unmodified CI artifact from [run 47107768105](https://github.com/BenFrohman/fefferman-clay-navier-stokes/actions/runs/47107768105) on commit `ff6a4e25` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.30.0-rc1`
+- `Build completed successfully (2650 jobs).`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 260 theorems in 7 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 8 of 8 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43937897224) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `0576450`, `leanprover/lean4:v4.30.0-rc1`. `lake build` passes; the sorry/axiom scan finds 0 hits; **260 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 8 of 8 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/fefferman-clay-navier-stokes/actions/runs/43937897224)).
@@ -176,3 +187,9 @@ Grok (xAI), via the Grok Bot assistant, provided scaffolding, drafting, and coll
 ## Zenodo archive
 
 - [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23867489.svg)](https://doi.org/10.5281/zenodo.23867489) Formalizing Fefferman's Official Periodic Navier-Stokes Problem (B) in Lean 4: Global Linear Strain Exclusion on T3, Biot-Savart Direction Depletion Identities, and Conditional Reductions via Beale-Kato-Majda — all versions: [10.5281/zenodo.23867489](https://doi.org/10.5281/zenodo.23867489); latest version: [10.5281/zenodo.23905347](https://doi.org/10.5281/zenodo.23905347)
+
+## Zenodo records: current versions
+
+Zenodo records cited above or linking to this repository, with their concept DOI and the current version on Zenodo. Version DOIs cited elsewhere in this README for a specific earlier version are left as they were.
+
+- Conditional Reduction of Periodic 3D Navier-Stokes Regularity to a Single High-Set Direction-Curvature Bound in Lean 4: concept DOI (all versions) [10.5281/zenodo.23749844](https://doi.org/10.5281/zenodo.23749844); current version (2026-11-11) [10.5281/zenodo.24144852](https://doi.org/10.5281/zenodo.24144852).
